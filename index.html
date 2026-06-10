@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pilates Studio | Conecta Cuerpo y Mente</title>
+    <!-- Font Awesome 6 (CDN gratuito para iconos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts (Playfair Display para títulos, Lato para texto) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Great+Vibes&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVEGACIÓN -->
+    <header>
+        <div class="logo">
+            <span><i class="fas fa-spa"></i> Pilates Studio</span>
+        </div>
+        <nav id="navbar">
+            <ul>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#benefits">Beneficios</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION (El corazón visual del flyer) -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            
+            <!-- Columna Izquierda: Silueta SVG (Reemplaza a la imagen de la persona) -->
+            <div class="hero-silhouette">
+                <!-- Dibujamos una silueta en SVG inline -->
+                <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Cabeza (Rulo de pelo) -->
+                    <circle cx="100" cy="40" r="18" fill="#4A3B32" />
+                    <!-- Cuerpo Superior -->
+                    <path d="M 80 60 Q 120 60 120 110 L 120 150 L 80 150 Q 80 110 80 60" fill="#4A3B32" />
+                    <!-- Brazo levantado (Estiramiento) -->
+                    <path d="M 90 70 Q 40 20 20 40" fill="none" stroke="#4A3B32" stroke-width="8" stroke-linecap="round" />
+                    <!-- Brazo izquierdo (apoyo) -->
+                    <path d="M 110 100 Q 150 120 160 150" fill="none" stroke="#4A3B32" stroke-width="8" stroke-linecap="round" />
+                    <!-- Pierna derecha (Doblada) -->
+                    <path d="M 85 150 Q 40 170 50 220 L 90 220 Q 110 180 115 150" fill="#4A3B32" />
+                    <!-- Pierna izquierda (Estirada al frente) -->
+                    <path d="M 105 170 Q 180 190 180 240" fill="none" stroke="#4A3B32" stroke-width="10" stroke-linecap="round" />
+                    <!-- Detalle cinturón/faja -->
+                    <path d="M 80 145 L 115 145" stroke="#2C3630" stroke-width="4" />
+                </svg>
+            </div>
+
+            <!-- Columna Derecha: Texto Principal y Detalles -->
+            <div class="hero-content">
+                <div class="hero-titles">
+                    <p class="subtitle">SOY PROFESORA DE</p>
+                    <h1 class="main-title">PILATES</h1>
+                    <p class="cursive-desc">en busca de personas</p>
+                    <p class="sub-desc">que quieran ejercitar su cuerpo y sentirse mejor</p>
+                </div>
+
+                <!-- Caja 1: Duración y Beneficios -->
+                <div class="info-card">
+                    <div class="time-box">
+                        <div class="icon-circle"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <span class="small-label">CLASE DE</span>
+                            <span class="big-number">40</span>
+                            <span class="small-label">MINUTOS</span>
+                        </div>
+                    </div>
+                    <div class="benefits-list">
+                        <i class="fas fa-check-circle"></i> Fortalece tu cuerpo<br>
+                        <i class="fas fa-check-circle"></i> Mejora tu postura<br>
+                        <i class="fas fa-check-circle"></i> Gana flexibilidad y reduce estrés
+                    </div>
+                </div>
+
+                <!-- Caja 2: Ubicación y Horario -->
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <div class="icon-circle"><i class="fas fa-map-pin"></i></div>
+                        <div>
+                            <span class="label">LUGAR:</span>
+                            <span class="value">Nuevo Vedado, Habana</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="icon-circle"><i class="fas fa-calendar-days"></i></div>
+                        <div>
+                            <span class="label">DÍAS:</span>
+                            <span class="value">Fines de semana</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="icon-circle"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <span class="label">HORA:</span>
+                            <span class="value">10:00 AM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caja 3: Precio y Contacto -->
+                <div class="price-card">
+                    <div class="price-text">
+                        <i class="fas fa-heart" style="color:#d9777b;"></i> 
+                        <span class="price-desc">Precio bastante económico<br> <small>A consultar al privado</small></span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fab fa-whatsapp"></i> 
+                        <span>NÚMERO A CONTACTAR:</span>
+                        <span class="phone-number">52580793</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE BENEFICIOS (Expandida) -->
+    <section id="benefits" class="features-section">
+        <h2>Razones para empezar</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-heart-circle"></i>
+                <h3>Fortalece tu cuerpo</h3>
+                <p>Trabaja el core, tonifica músculos y previene lesiones.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-arrow-up"></i>
+                <h3>Mejora tu postura</h3>
+                <p>Alinea tu columna y corrige malos hábitos posturales.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-hand-peace"></i>
+                <h3>Gana flexibilidad</h3>
+                <p>Movimientos fluidos que aumentan tu rango de movimiento.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-brain"></i>
+                <h3>Reduce el estrés</h3>
+                <p>Concentración y respiración para una mente tranquila.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE CONTACTO (Formulario) -->
+    <section id="contact" class="contact-section">
+        <div class="contact-wrapper">
+            <h2>¿Lista para empezar? Contáctame</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Tu Nombre:</label>
+                    <input type="text" id="name" placeholder="Ej: María Pérez" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Tu Correo Electrónico:</label>
+                    <input type="email" id="email" placeholder="maria@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Tu Mensaje:</label>
+                    <textarea id="message" rows="3" placeholder="¡Hola! Me interesa saber más sobre las clases..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2026 Pilates Studio. Todos los derechos reservados. Diseño libre de imágenes.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
